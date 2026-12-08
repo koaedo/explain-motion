@@ -1,0 +1,52 @@
+{
+  "name": "explain-motion",
+  "version": "3.0.0",
+  "description": "Explainer Engine V3.0 converting complex concepts into true vector hand-drawn whiteboard animations",
+  "main": "dist/index.js",
+  "bin": {
+    "explain-motion": "dist/cli/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli/index.js",
+    "dev": "tsx src/cli/index.ts",
+    "create": "tsx src/cli/index.ts create",
+    "render": "tsx src/cli/index.ts render",
+    "render:v3": "tsx scripts/run_v30_upgrade_e2e.ts",
+    "preview": "tsx src/cli/index.ts preview",
+    "verify": "tsx src/cli/index.ts verify",
+    "test": "tsx test/index.ts",
+    "test:ink": "tsx tests/ink-engine.test.ts"
+  },
+  "keywords": [
+    "explainer",
+    "motion-graphics",
+    "whiteboard",
+    "roughjs",
+    "gsap",
+    "hyperframes",
+    "tts",
+    "video-generation"
+  ],
+  "author": "Kodofox",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^13.1.0",
+    "dotenv": "^16.4.7",
+    "gsap": "^3.15.1",
+    "perfect-freehand": "^1.2.3",
+    "picocolors": "^1.1.1",
+    "puppeteer": "^24.4.0",
+    "rough-notation": "^0.5.1",
+    "roughjs": "^4.6.6",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@hyperframes/core": "^0.9.37",
+    "@types/node": "^22.13.10",
+    "hyperframes": "^0.9.37",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

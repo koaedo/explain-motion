@@ -1,0 +1,27 @@
+{
+  "version": "v2.2-core-freeze",
+  "topic": "RAG (Retrieval-Augmented Generation)",
+  "regressionInvariants": {
+    "duplicateCoreEntityCount": 0,
+    "ghostOverlapCount": 0,
+    "unintendedBlankTransitionDurationSeconds": 0.0,
+    "preRenderPopCount": 0,
+    "semanticRegionManualCoordinateCount": 0,
+    "monotonicRevealAllPassed": true,
+    "minSignificantGrowthSamples": 3,
+    "maxAllowedSingleForwardJumpPct": 45.0,
+    "sameSemanticEntityInstancePersistence": true,
+    "recapEntityReuse": true,
+    "ffprobeMetadataReportMatch": true
+  },
+  "goldenBaselineMetrics": {
+    "videoDurationSeconds": 40.83,
+    "audioDurationSeconds": 40.87,
+    "fps": 30,
+    "resolution": "1920x1080",
+    "totalCoreEntities": 5,
+    "totalAuditedEntities": 5,
+    "passedEntities": 5,
+    "averageMainContentRoiDensityPct": 11.16
+  }
+}
