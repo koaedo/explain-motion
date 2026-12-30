@@ -130,4 +130,4 @@ See [ARCHITECTURE.md](./ARCHITECTURE.md) and [docs/v2.2-core-architecture.md](./
 
 MIT License — see [LICENSE](./LICENSE) and [THIRD_PARTY_LICENSES.md](./THIRD_PARTY_LICENSES.md).
 
-Built by **[Kodofox](https://github.com/koaedo)**.
+Built by **[Kodofox](https://kodofox.is-a.dev)** · [GitHub](https://github.com/koaedo).

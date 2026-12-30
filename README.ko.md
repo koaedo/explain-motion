@@ -130,4 +130,4 @@ ExplainMotion은 **개념 기획·QA 판단 레이어**와 결정적 **벡터 �
 
 MIT License — 자세한 내용은 [LICENSE](./LICENSE) 및 [THIRD_PARTY_LICENSES.md](./THIRD_PARTY_LICENSES.md)를 참고하십시오.
 
-제작: **[Kodofox (코도폭스)](https://github.com/koaedo)**
+제작: **[Kodofox (코도폭스)](https://kodofox.is-a.dev)** · [GitHub](https://github.com/koaedo)
